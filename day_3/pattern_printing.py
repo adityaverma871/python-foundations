@@ -1,0 +1,18 @@
+for i in range(0,5):
+    for j in range(i):
+        print("*", end="")
+    print()    
+
+
+
+#reverse start 
+for i in range(5,0,-1):
+    for j in range(i):
+        print("*", end="")
+    print()    
+
+#number pattern 
+for i in range(0,6):
+    for j in range(1, i+1):
+        print(j, end= "")
+    print()
