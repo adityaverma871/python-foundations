@@ -1,0 +1,22 @@
+[
+    {
+        "category": "Food",
+        "amount": 150.0
+    },
+    {
+        "category": "Transport",
+        "amount": 80.0
+    },
+    {
+        "category": "Shopping",
+        "amount": 500.0
+    },
+    {
+        "category": "College",
+        "amount": 120.0
+    },
+    {
+        "category": "food",
+        "amount": 220.0
+    }
+]
